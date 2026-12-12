@@ -1,0 +1,38 @@
+{
+  "manifestVersion": 1,
+  "id": "example.point",
+  "version": "0.1.0",
+  "displayName": {
+    "en": "GeoJSON point",
+    "zh-CN": "经纬度转 GeoJSON"
+  },
+  "description": {
+    "en": "Build a GeoJSON Point from longitude and latitude offline.",
+    "zh-CN": "离线校验经纬度，返回一个 GeoJSON 点。"
+  },
+  "publisher": "example",
+  "license": "LicenseRef-PanoOne",
+  "engines": {
+    "panoone": ">=0.7.0-0 <0.8.0",
+    "pluginApi": "~0.1.0"
+  },
+  "platforms": [
+    "any"
+  ],
+  "runtime": {
+    "type": "node",
+    "entry": "main.mjs"
+  },
+  "activation": [
+    "onTool:point.geojson"
+  ],
+  "permissions": {},
+  "contributes": {
+    "tools": "tools.json"
+  },
+  "files": {
+    "main.mjs": "ecf89d5528cbf6b116b15aef7452de287a9428df45cf0e342b547bdd987d70e3",
+    "sdk/index.mjs": "1757fe6dcb65dceba0423b08e23d752437ad269fd3c444671d99896a2b56d833",
+    "tools.json": "31cd8ff45833452ec2e45b1e0e9bd2731cd02b3a3d1f7e217cf1ae4895666f49"
+  }
+}

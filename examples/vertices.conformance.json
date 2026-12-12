@@ -1,0 +1,18 @@
+{
+  "calls": {
+    "source.discover": {
+      "params": {
+        "region": {
+          "type": "Polygon",
+          "coordinates": [[[120, 30], [121, 30], [121, 31], [120, 31], [120, 30]]]
+        }
+      }
+    }
+  },
+  "cancellation": {
+    "call": "source.discover",
+    "params": { "settings": { "delayMs": 500 } },
+    "afterMs": 100
+  },
+  "resume": { "call": "source.discover", "killAfterBatches": 2 }
+}

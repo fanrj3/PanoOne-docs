@@ -1,0 +1,7 @@
+[
+  {
+    "name": "sequence_id",
+    "type": "string",
+    "label": { "en": "Sequence", "zh-CN": "序列" }
+  }
+]

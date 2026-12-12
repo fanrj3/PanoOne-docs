@@ -1,0 +1,26 @@
+{
+  "manifestVersion": 1,
+  "id": "example.vertices",
+  "version": "0.1.0",
+  "publisher": "example",
+  "displayName": { "en": "Region vertices", "zh-CN": "选区顶点" },
+  "license": "MIT",
+  "engines": { "panoone": ">=0.7.0-0 <0.8.0", "pluginApi": "~0.1.0" },
+  "platforms": ["any"],
+  "runtime": { "type": "python", "entry": "main.py" },
+  "activation": ["onSource:vertices"],
+  "permissions": { "filesystem": "scoped" },
+  "contributes": {
+    "sources": [{
+      "namespace": "vertices",
+      "capabilities": {
+        "discover": { "region": ["Polygon"], "resume": "cursor" },
+        "geometry": { "type": "point", "required": true },
+        "assets": ["image"],
+        "acquire": { "strategies": ["single"] }
+      },
+      "fields": "fields.json"
+    }]
+  },
+  "files": {}
+}
